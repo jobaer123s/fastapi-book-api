@@ -1,7 +1,7 @@
 from sqlalchemy import create_engine, MetaData
 import databases
 
-DATABASE_URL = "postgresql+asyncpg://postgres:postgres@localhost:5432/bookdb"
+DATABASE_URL = "postgresql+asyncpg://odoo18:odoo18@localhost:5432/bookdb"
 
 database = databases.Database(DATABASE_URL)
 metadata = MetaData()
